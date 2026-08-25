@@ -1,0 +1,58 @@
+{
+  "id": "hotel-checkin",
+  "title": "酒店入住",
+  "titleEn": "Hotel Check-in",
+  "category": "travel",
+  "difficulty": 2,
+  "estimatedMinutes": 7,
+  "coverEmoji": "🏨",
+  "description": "到达酒店办理入住,处理预订确认、押金、早餐等问题。",
+  "dialogue": [
+    { "id": "l1", "speaker": "Narrator", "en": "You walk up to the hotel reception desk.", "zh": "你走到酒店前台。" },
+    { "id": "l2", "speaker": "A", "en": "Hi, I have a reservation under the name Lee.", "zh": "你好,我有一个预订,姓李。" },
+    { "id": "l3", "speaker": "B", "en": "Welcome! Let me check that for you. Yes, a deluxe room for three nights?", "zh": "欢迎!我帮您查一下。是的,豪华房三晚,对吗?" },
+    { "id": "l4", "speaker": "A", "en": "That's right. Does the room include breakfast?", "zh": "对的。房间含早餐吗?" },
+    { "id": "l5", "speaker": "B", "en": "Yes, breakfast is served from 6:30 to 10 in the lobby restaurant.", "zh": "有的,早餐 6:30 到 10 点在大堂餐厅供应。" },
+    { "id": "l6", "speaker": "A", "en": "Perfect. Is there free Wi-Fi in the room?", "zh": "太好了。房间有免费 Wi-Fi 吗?" },
+    { "id": "l7", "speaker": "B", "en": "Absolutely. The password is on this card.", "zh": "当然有。密码在这张卡上。" },
+    { "id": "l8", "speaker": "A", "en": "Could I also have a late check-out on Sunday?", "zh": "周日可以延迟退房吗?" },
+    { "id": "l9", "speaker": "B", "en": "Sure, we can offer you a 1 p.m. check-out at no extra charge.", "zh": "可以的,周日延迟到下午 1 点,不另收费。" },
+    { "id": "l10", "speaker": "A", "en": "Great, thank you!", "zh": "太好了,谢谢!" }
+  ],
+  "vocabulary": [
+    { "word": "reservation", "phonetic": "/ˌrezərˈveɪʃn/", "pos": "n.", "meaning": "预订;预约" },
+    { "word": "deluxe", "phonetic": "/dɪˈlʌks/", "pos": "adj.", "meaning": "豪华的" },
+    { "word": "check-out", "phonetic": "/ˈtʃekaʊt/", "pos": "n.", "meaning": "退房" },
+    { "word": "Wi-Fi", "phonetic": "/ˈwaɪfaɪ/", "pos": "n.", "meaning": "无线网络" },
+    { "word": "lobby", "phonetic": "/ˈlɑːbi/", "pos": "n.", "meaning": "大堂" },
+    { "word": "reception", "phonetic": "/rɪˈsepʃn/", "pos": "n.", "meaning": "前台;接待" }
+  ],
+  "patterns": [
+    {
+      "pattern": "I have a reservation under the name ___.",
+      "meaning": "我有一个预订,姓 ___。",
+      "usage": "办理入住时表明身份",
+      "example": "I have a reservation under the name Smith.",
+      "exampleZh": "我有一个预订,姓史密斯。"
+    },
+    {
+      "pattern": "Does the room include ___?",
+      "meaning": "房间含 ___ 吗?",
+      "usage": "询问服务或设施",
+      "example": "Does the room include breakfast?",
+      "exampleZh": "房间含早餐吗?"
+    },
+    {
+      "pattern": "Could I also have ___?",
+      "meaning": "我还可以 ___ 吗?",
+      "usage": "礼貌地提出额外请求",
+      "example": "Could I also have a wake-up call at 7?",
+      "exampleZh": "我可以再加一个 7 点的叫醒服务吗?"
+    }
+  ],
+  "practiceHints": [
+    "注意 under the name 这种介词搭配",
+    "询问设施时的常见关键词:breakfast、Wi-Fi、parking"
+  ],
+  "tags": ["hotel", "travel", "check-in", "reservation"]
+}

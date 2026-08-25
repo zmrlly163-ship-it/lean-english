@@ -1,0 +1,66 @@
+{
+  "id": "airport-checkin",
+  "title": "机场值机",
+  "titleEn": "Airport Check-in",
+  "category": "travel",
+  "difficulty": 2,
+  "estimatedMinutes": 8,
+  "coverEmoji": "✈️",
+  "description": "在机场柜台办理登机手续的完整对话,从出示护照到拿到登机牌。",
+  "dialogue": [
+    { "id": "l1", "speaker": "Narrator", "en": "You arrive at the check-in counter.", "zh": "你来到值机柜台前。" },
+    { "id": "l2", "speaker": "A", "en": "Good morning. I'd like to check in for flight CA983.", "zh": "早上好。我想办理 CA983 航班的登机手续。" },
+    { "id": "l3", "speaker": "B", "en": "Good morning. May I see your passport and booking confirmation?", "zh": "早上好。请出示您的护照和预订确认单。" },
+    { "id": "l4", "speaker": "A", "en": "Sure, here you are.", "zh": "好的,给您。" },
+    { "id": "l5", "speaker": "B", "en": "Thank you. How many bags would you like to check in?", "zh": "谢谢。您要托运几件行李?" },
+    { "id": "l6", "speaker": "A", "en": "Just one suitcase, please. I'd prefer a window seat if possible.", "zh": "就一个行李箱。如果可能的话,我想要靠窗的座位。" },
+    { "id": "l7", "speaker": "B", "en": "Got it. Your seat is 22A, a window seat. Here's your boarding pass.", "zh": "好的。您的座位是 22A,靠窗。这是您的登机牌。" },
+    { "id": "l8", "speaker": "A", "en": "What time does boarding start?", "zh": "什么时候开始登机?" },
+    { "id": "l9", "speaker": "B", "en": "Boarding begins at 9:40 at gate B12. Have a pleasant flight!", "zh": "9 点 40 在 B12 登机口开始登机。祝您旅途愉快!" }
+  ],
+  "vocabulary": [
+    { "word": "check in", "phonetic": "/tʃek ɪn/", "pos": "v.", "meaning": "办理登机手续;入住", "example": "We need to check in two hours before the flight.", "exampleZh": "我们需要在起飞前两小时办理登机。" },
+    { "word": "boarding pass", "phonetic": "/ˈbɔːrdɪŋ pæs/", "pos": "n.", "meaning": "登机牌" },
+    { "word": "window seat", "phonetic": "/ˈwɪndoʊ siːt/", "pos": "n.", "meaning": "靠窗座位" },
+    { "word": "aisle seat", "phonetic": "/aɪl siːt/", "pos": "n.", "meaning": "靠走道座位" },
+    { "word": "suitcase", "phonetic": "/ˈsuːtkeɪs/", "pos": "n.", "meaning": "手提箱;行李箱" },
+    { "word": "gate", "phonetic": "/ɡeɪt/", "pos": "n.", "meaning": "登机口" },
+    { "word": "confirmation", "phonetic": "/ˌkɑːnfərˈmeɪʃn/", "pos": "n.", "meaning": "确认;确认单" }
+  ],
+  "patterns": [
+    {
+      "pattern": "I'd like to check in for flight ___.",
+      "meaning": "我想办理 ___ 航班的登机手续。",
+      "usage": "在柜台办理登机时礼貌地表达需求",
+      "example": "I'd like to check in for flight BA289.",
+      "exampleZh": "我想办理 BA289 航班的登机手续。",
+      "variations": ["I'd like to ...", "I'd prefer a window seat.", "I'd like an aisle seat."]
+    },
+    {
+      "pattern": "May I see your ___?",
+      "meaning": "我可以看一下您的 ___ 吗?",
+      "usage": "工作人员请乘客出示证件的礼貌表达",
+      "example": "May I see your passport, please?",
+      "exampleZh": "请出示您的护照。"
+    },
+    {
+      "pattern": "How many ___ would you like to ___?",
+      "meaning": "您想要 ___ 多少 ___ ?",
+      "usage": "询问数量或需求",
+      "example": "How many bags would you like to check in?",
+      "exampleZh": "您要托运几件行李?"
+    },
+    {
+      "pattern": "Is it possible to ___?",
+      "meaning": "___ 是否有这个选项?",
+      "usage": "礼貌地提出请求或偏好",
+      "example": "Is it possible to have a window seat?",
+      "exampleZh": "我可以坐靠窗的座位吗?"
+    }
+  ],
+  "practiceHints": [
+    "重点练习 'I'd like to' 与 'May I' 的礼貌请求句型",
+    "注意航班号、座位偏好等关键词"
+  ],
+  "tags": ["airport", "check-in", "flight", "travel", "boarding"]
+}

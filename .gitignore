@@ -9,6 +9,14 @@ dist/
 web-build/
 expo-env.d.ts
 
+# legacy / removed entry files
+App.tsx
+index.ts
+
+# generated artifacts
+lean-h5.zip
+.expo-export-test/
+
 # Native
 .kotlin/
 *.orig.*

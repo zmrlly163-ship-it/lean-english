@@ -1,0 +1,64 @@
+{
+  "id": "shopping-clothes",
+  "title": "买衣服",
+  "titleEn": "Shopping for Clothes",
+  "category": "shopping",
+  "difficulty": 1,
+  "estimatedMinutes": 6,
+  "coverEmoji": "🛍️",
+  "description": "在服装店找尺码、试穿、询问退换货政策的完整对话。",
+  "dialogue": [
+    { "id": "l1", "speaker": "A", "en": "Excuse me, do you have this shirt in a medium?", "zh": "请问,这件衬衫有中码吗?" },
+    { "id": "l2", "speaker": "B", "en": "Let me check. Yes, here's the last one in medium.", "zh": "我看看。中码只剩这一件了。" },
+    { "id": "l3", "speaker": "A", "en": "Great. Could I try it on?", "zh": "好的。我能试穿一下吗?" },
+    { "id": "l4", "speaker": "B", "en": "Sure, the fitting rooms are right over there.", "zh": "当然,试衣间就在那边。" },
+    { "id": "l5", "speaker": "Narrator", "en": "After trying it on...", "zh": "试穿之后……" },
+    { "id": "l6", "speaker": "A", "en": "It fits well, but I think I'll keep browsing. What's your return policy?", "zh": "挺合身的,但我再逛逛。你们的退货政策是怎样的?" },
+    { "id": "l7", "speaker": "B", "en": "You can return anything within 30 days with the receipt.", "zh": "30 天内凭小票都可以退。" },
+    { "id": "l8", "speaker": "A", "en": "Perfect, I'll take it. Do you accept credit cards?", "zh": "好的,我要这件。你们收信用卡吗?" },
+    { "id": "l9", "speaker": "B", "en": "Yes, we accept all major cards. The total comes to forty-nine dollars.", "zh": "是的,所有主流卡都可以。总共 49 美元。" }
+  ],
+  "vocabulary": [
+    { "word": "fit", "phonetic": "/fɪt/", "pos": "v.", "meaning": "合身;适合", "example": "It fits perfectly.", "exampleZh": "非常合身。" },
+    { "word": "fitting room", "phonetic": "/ˈfɪtɪŋ ruːm/", "pos": "n.", "meaning": "试衣间" },
+    { "word": "return policy", "phonetic": "/rɪˈtɜːrn ˈpɑːləsi/", "pos": "n.", "meaning": "退货政策" },
+    { "word": "receipt", "phonetic": "/rɪˈsiːt/", "pos": "n.", "meaning": "收据;小票" },
+    { "word": "browse", "phonetic": "/braʊz/", "pos": "v.", "meaning": "浏览;逛" },
+    { "word": "credit card", "phonetic": "/ˈkredɪt kɑːrd/", "pos": "n.", "meaning": "信用卡" }
+  ],
+  "patterns": [
+    {
+      "pattern": "Do you have this in ___?",
+      "meaning": "这个有 ___ 码的吗?",
+      "usage": "询问尺码或颜色",
+      "example": "Do you have this jacket in a large?",
+      "exampleZh": "这件夹克有大码吗?"
+    },
+    {
+      "pattern": "Could I try it on?",
+      "meaning": "我能试穿一下吗?",
+      "usage": "请求试穿",
+      "example": "Could I try this on?",
+      "exampleZh": "我能试一下这件吗?"
+    },
+    {
+      "pattern": "What's your return policy?",
+      "meaning": "你们的退货政策是怎样的?",
+      "usage": "询问售后服务",
+      "example": "What's your return policy on sale items?",
+      "exampleZh": "打折商品的退货政策是怎样的?"
+    },
+    {
+      "pattern": "Do you accept ___?",
+      "meaning": "你们收 ___ 吗?",
+      "usage": "询问支付方式",
+      "example": "Do you accept mobile payments?",
+      "exampleZh": "你们支持移动支付吗?"
+    }
+  ],
+  "practiceHints": [
+    "购物场景常用词汇:size, color, price, discount, sale",
+    "退换货的关键词:return, exchange, refund, receipt"
+  ],
+  "tags": ["shopping", "clothes", "store", "retail"]
+}

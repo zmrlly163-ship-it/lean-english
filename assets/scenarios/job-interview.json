@@ -1,0 +1,66 @@
+{
+  "id": "job-interview",
+  "title": "求职面试",
+  "titleEn": "Job Interview",
+  "category": "business",
+  "difficulty": 3,
+  "estimatedMinutes": 12,
+  "coverEmoji": "💼",
+  "description": "面试官询问背景、工作经历和职业规划,你自信地回答。",
+  "dialogue": [
+    { "id": "l1", "speaker": "B", "en": "Thank you for coming in today. Could you tell me a bit about yourself?", "zh": "感谢您今天来面试。能介绍一下您自己吗?" },
+    { "id": "l2", "speaker": "A", "en": "Of course. I have five years of experience in marketing, and I'm excited about this role.", "zh": "好的。我有五年的市场营销经验,并且对这个岗位非常感兴趣。" },
+    { "id": "l3", "speaker": "B", "en": "What attracted you to our company?", "zh": "是什么吸引了您加入我们公司?" },
+    { "id": "l4", "speaker": "A", "en": "I'm impressed by your focus on innovation and your global team.", "zh": "我对贵公司对创新的重视以及全球化的团队印象深刻。" },
+    { "id": "l5", "speaker": "B", "en": "What would you say is your biggest strength?", "zh": "您认为自己最大的优势是什么?" },
+    { "id": "l6", "speaker": "A", "en": "I'd say I'm a strong communicator and I'm comfortable working with cross-functional teams.", "zh": "我认为我是一个沟通能力很强的人,也很适应跨部门合作。" },
+    { "id": "l7", "speaker": "B", "en": "Where do you see yourself in five years?", "zh": "您对五年后的自己有怎样的规划?" },
+    { "id": "l8", "speaker": "A", "en": "I'd love to grow into a leadership role and mentor junior team members.", "zh": "我希望成长为一个领导者,并指导团队新人。" },
+    { "id": "l9", "speaker": "B", "en": "Great. Do you have any questions for me?", "zh": "很好。您有什么想问我的吗?" },
+    { "id": "l10", "speaker": "A", "en": "Yes. What does success look like in this role in the first six months?", "zh": "有。这个岗位在前六个月的成就是怎样的?" }
+  ],
+  "vocabulary": [
+    { "word": "experience", "phonetic": "/ɪkˈspɪriəns/", "pos": "n.", "meaning": "经验;经历" },
+    { "word": "role", "phonetic": "/roʊl/", "pos": "n.", "meaning": "角色;岗位" },
+    { "word": "innovation", "phonetic": "/ˌɪnəˈveɪʃn/", "pos": "n.", "meaning": "创新" },
+    { "word": "strength", "phonetic": "/streŋθ/", "pos": "n.", "meaning": "优势;长处" },
+    { "word": "communicator", "phonetic": "/kəˈmjuːnɪkeɪtər/", "pos": "n.", "meaning": "善于沟通者" },
+    { "word": "cross-functional", "phonetic": "/krɔːs ˈfʌŋkʃənəl/", "pos": "adj.", "meaning": "跨部门的" },
+    { "word": "mentor", "phonetic": "/ˈmentɔːr/", "pos": "v./n.", "meaning": "指导;导师" }
+  ],
+  "patterns": [
+    {
+      "pattern": "I have ___ years of experience in ___.",
+      "meaning": "我有 ___ 年 ___ 方面的经验。",
+      "usage": "介绍自己的背景",
+      "example": "I have three years of experience in product design.",
+      "exampleZh": "我有三年的产品设计经验。"
+    },
+    {
+      "pattern": "What attracted you to ___?",
+      "meaning": "是什么吸引了你到 ___ ?",
+      "usage": "面试中询问动机",
+      "example": "What attracted you to our company?",
+      "exampleZh": "是什么吸引了您加入我们公司?"
+    },
+    {
+      "pattern": "I'd say ___.",
+      "meaning": "我会说 ___。",
+      "usage": "表达个人观点",
+      "example": "I'd say I'm a quick learner.",
+      "exampleZh": "我认为我学东西很快。"
+    },
+    {
+      "pattern": "I see myself ___ in ___ years.",
+      "meaning": "我期望 ___ 年后 ___。",
+      "usage": "谈论职业规划",
+      "example": "I see myself leading a team in five years.",
+      "exampleZh": "我希望五年后能带领一个团队。"
+    }
+  ],
+  "practiceHints": [
+    "练习 STAR 法则:情境、任务、行动、结果",
+    "准备好与简历一致的英文自我介绍"
+  ],
+  "tags": ["interview", "job", "career", "business", "professional"]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "restaurant-order",
+  "title": "餐厅点餐",
+  "titleEn": "Ordering at a Restaurant",
+  "category": "dining",
+  "difficulty": 1,
+  "estimatedMinutes": 6,
+  "coverEmoji": "🍝",
+  "description": "在西餐厅与服务员点餐,包括询问菜单、推荐菜、点饮料和结账。",
+  "dialogue": [
+    { "id": "l1", "speaker": "Narrator", "en": "The waiter approaches your table.", "zh": "服务员走到你的桌边。" },
+    { "id": "l2", "speaker": "B", "en": "Hi there! Are you ready to order?", "zh": "您好!请问您准备好点餐了吗?" },
+    { "id": "l3", "speaker": "A", "en": "Not quite yet. Could we have a few more minutes, please?", "zh": "还没呢。能再给我们几分钟吗?" },
+    { "id": "l4", "speaker": "B", "en": "Of course. I'll be right back with some water.", "zh": "好的,我去给您倒杯水。" },
+    { "id": "l5", "speaker": "Narrator", "en": "Five minutes later.", "zh": "五分钟后。" },
+    { "id": "l6", "speaker": "A", "en": "I'll have the grilled salmon, and she'd like the pasta of the day.", "zh": "我要烤三文鱼,我朋友要今日意面。" },
+    { "id": "l7", "speaker": "B", "en": "Great choices. And to drink?", "zh": "很棒的选择。喝点什么?" },
+    { "id": "l8", "speaker": "A", "en": "Two glasses of white wine, please. And could I see the dessert menu?", "zh": "两杯白葡萄酒。能看一下甜点菜单吗?" },
+    { "id": "l9", "speaker": "B", "en": "Sure. I'll bring the dessert menu with your drinks.", "zh": "好的。甜点菜单会随饮品一起送上。" }
+  ],
+  "vocabulary": [
+    { "word": "order", "phonetic": "/ˈɔːrdər/", "pos": "v./n.", "meaning": "点餐;订单", "example": "I'd like to order now.", "exampleZh": "我现在想点餐。" },
+    { "word": "menu", "phonetic": "/ˈmenjuː/", "pos": "n.", "meaning": "菜单" },
+    { "word": "recommend", "phonetic": "/ˌrekəˈmend/", "pos": "v.", "meaning": "推荐", "example": "What do you recommend?", "exampleZh": "你有什么推荐?" },
+    { "word": "grilled", "phonetic": "/ɡrɪld/", "pos": "adj.", "meaning": "烤制的" },
+    { "word": "pasta", "phonetic": "/ˈpæstə/", "pos": "n.", "meaning": "意大利面" },
+    { "word": "dessert", "phonetic": "/dɪˈzɜːrt/", "pos": "n.", "meaning": "甜点" },
+    { "word": "waiter", "phonetic": "/ˈweɪtər/", "pos": "n.", "meaning": "服务员" }
+  ],
+  "patterns": [
+    {
+      "pattern": "Could I have ___ , please?",
+      "meaning": "请给我 ___ 好吗?",
+      "usage": "礼貌地请求物品或服务",
+      "example": "Could I have the menu, please?",
+      "exampleZh": "请给我菜单好吗?"
+    },
+    {
+      "pattern": "What do you recommend?",
+      "meaning": "你有什么推荐?",
+      "usage": "请服务员推荐菜品",
+      "example": "What do you recommend for today?",
+      "exampleZh": "你今天有什么推荐?"
+    },
+    {
+      "pattern": "I'll have ___.",
+      "meaning": "我要 ___。",
+      "usage": "点餐时的表达",
+      "example": "I'll have the grilled salmon.",
+      "exampleZh": "我要烤三文鱼。"
+    },
+    {
+      "pattern": "Could we have a few more minutes?",
+      "meaning": "我们能再多几分钟吗?",
+      "usage": "还没准备好时请求时间",
+      "example": "Could we have a few more minutes, please?",
+      "exampleZh": "能再给我们几分钟吗?"
+    }
+  ],
+  "practiceHints": [
+    "练习 'Could I' 与 'I'll have' 的不同语气",
+    "注意 'recommend' 在餐饮场景的常用搭配"
+  ],
+  "tags": ["restaurant", "food", "dining", "order", "menu"]
+}
